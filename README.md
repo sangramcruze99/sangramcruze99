@@ -2,7 +2,7 @@
 
 # Hi 👋, I'm Sangram Cruze
 
-### 🚀 Passionate Full Stack Java Developer from Bangladesh 🇧🇩
+### 🚀 Passionate Full Stack Developer from Bangladesh 🇧🇩
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Full+Stack+Java+Developer;Spring+Boot+Developer;Backend+Developer;Always+Learning+New+Technologies;Open+Source+Enthusiast" alt="Typing SVG" />
 
