@@ -20,7 +20,7 @@
 
 # 👨‍💻 About Me
 
-- 💻 Full Stack Java Developer
+- 💻 Full Stack  Developer
 - 🌱 Currently learning **Spring Boot Microservices**
 - 🚀 Interested in scalable backend systems
 - 📚 Passionate about clean code and software architecture
